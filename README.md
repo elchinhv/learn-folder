@@ -19,6 +19,8 @@ Bare `/learn-folder <source-path> [name]` also works when no other command has t
 
 The run stops once for you: after it builds the outline, it shows you the tree and waits for "approve" or your changes. No notes are written before that. On later runs it asks again only if the structure changed.
 
+> **Model and effort:** a run reads every source file and writes many notes, using parallel subagents, so more capable models and higher effort settings can consume tokens quickly. Choose them to match the size of your source. Sonnet 5.5 at medium effort is a good starting point.
+
 ## Install
 
 The paths below (`~/dev/learn-folder`, `~/notes/learn`) are examples. Replace them with wherever you cloned this repo and wherever your vault lives.

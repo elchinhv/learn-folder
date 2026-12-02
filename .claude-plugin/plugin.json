@@ -1,0 +1,10 @@
+{
+  "name": "learn-folder",
+  "version": "0.1.0",
+  "description": "Turn a source folder into a layered, recursively linked Obsidian learning graph: inventory, parallel concept extraction, a DAG outline you approve, small standalone notes, and a validator for links, cycles, size and coverage. Re-runs update only what changed.",
+  "author": {
+    "name": "elchi"
+  },
+  "keywords": ["obsidian", "learning", "knowledge-graph", "notes", "study"],
+  "dependencies": ["obsidian@obsidian-skills"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "learn-folder",
+  "owner": {
+    "name": "elchi"
+  },
+  "description": "Marketplace for the learn-folder Claude Code plugin.",
+  "allowCrossMarketplaceDependenciesOn": ["obsidian-skills"],
+  "plugins": [
+    {
+      "name": "learn-folder",
+      "source": "./",
+      "description": "Turn a source folder into a layered, recursively linked Obsidian learning graph with a review checkpoint and a coverage validator."
+    }
+  ]
+}
